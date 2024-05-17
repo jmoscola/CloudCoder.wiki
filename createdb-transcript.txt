@@ -1,0 +1,47 @@
+Please enter some information needed to configure the Cloudcoder
+database.  (Hit enter to accept a default value, if there is one.)
+Enter a username for your CloudCoder account: 
+[default: ] ==> jspacco
+
+Enter a password for your CloudCoder account
+[default: ] ==> asdfasdf
+
+What is your first name?
+[default: ] ==> jaime
+
+What is your last name?
+[default: ] ==> spacco
+
+What is your email address?
+[default: ] ==> jspacco@knox.edu
+
+What is your website URL?
+[default: ] ==> http://www.knox.edu/academics/faculty/spacco-jaime.html
+
+What is your institution name (e.g, 'Unseen University')?
+[default: ] ==> Knox College
+
+Enter the URL of the exercise repository
+[default: https://cloudcoder.org/repo] ==> 
+
+Creating database
+Creating schema version table...
+Creating table cc_changes
+Creating table cc_configuration_settings
+Creating table cc_courses
+Creating table cc_course_registrations
+Creating table cc_events
+Creating table cc_problems
+Creating table cc_submission_receipts
+Creating table cc_terms
+Creating table cc_test_cases
+Creating table cc_test_results
+Creating table cc_users
+Adding configuration settings...
+Creating terms...
+Creating demo course...
+Creating initial user...
+Registering initial user for demo course...
+Creating hello, world problem in demo course...
+Creating test case for hello, world problem...
+Success!

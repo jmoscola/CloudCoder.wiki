@@ -1,0 +1,17 @@
+Do you want to read new configuration properties from a file?
+[default: no] ==> yes
+
+What is the name of the file containing the new configuration properties?
+[default: cloudcoder.properties] ==> 
+
+What is the name of the jarfile containing all of the code for CloudCoder?
+[default: cloudcoderApp.jar] ==> 
+
+Wrote new configuration properties to cloudcoder.properties contained in jarfile cloudcoderApp.jar
+Would you like to set these configuration properties for your CloudCoder builder?
+[default: yes] ==> 
+
+What is the name of the jarfile containing the code for the CloudCoder builder?
+[default: cloudcoderBuilder.jar] ==> 
+
+Wrote new configuration properties to cloudcoder.properties contained in jarfile cloudcoderBuilder.jar
